@@ -2,6 +2,10 @@
 
 All notable changes to `cpa-gate` are documented in this file.
 
+## 2026-12-22
+
+- Pin GitHub Actions to full commit SHAs and keep version hints for dependency updates.
+
 ## Documentation update - 2026-11-17
 
 - README 明确标注停更并补充独立 Node.js 控制台实拍，说明当时承接功能的是本项目的 CLIProxyAPI fork。
